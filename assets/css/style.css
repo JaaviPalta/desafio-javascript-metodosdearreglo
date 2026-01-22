@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* centrado section */
+.centro {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 150px;
+}
+
+/* caja principal */
+#caja {
+    background-color: rgb(231, 231, 231);
+    width: 900px;
+    border: black solid 1px;
+    padding-bottom: 20px;
+}
+
+/* título */
+.container h1 {
+    padding: 20px;
+}
+
+.container hr {
+    margin: 20px;
+}
+
+/* input */
+#caja2 {
+    padding: 20px;
+}
+
+#input {
+    padding: 10px;
+    width: 710px;
+}
+
+#boton-agregar {
+    padding: 10px;
+    margin-left: 10px;
+    width: 100px;
+    background-color: rgb(0, 104, 0);
+    color: white;
+    font-weight: bold;
+}
+
+/* contador + listado */
+.caja3 {
+    display: flex;
+    flex-direction: row;
+    margin-left: 20px;
+    gap: 170px;
+}
+
+/* contadores */
+.total,
+.realizadas {
+    font-weight: bold;
+}
+
+/* listas */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/*  ID / Tareas */
+.labels {
+    display: flex;
+    gap: 120px;
+    font-weight: bold;
+}
+
+/* contenedor de columnas */
+.visor {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+/* columna ID */
+.ID {
+    width: 110px;
+    text-align: center;
+}
+
+/* columna tareas */
+.tareaa {
+    width: 450px;
+}
+
+/* filas alineadas */
+#lista-id li,
+#lista-tareas li {
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+/* item tarea */
+.tarea-item {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* texto tarea */
+.tarea-texto {
+    flex: 1;
+    margin-right: 10px;
+    word-break: break-word;
+}
+
+/* checkbox + botón */
+.controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* tarea completada */
+.completada {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* botón eliminar */
+button {
+    border: 1px solid #999;
+    background-color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ddd;
+}
